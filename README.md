@@ -15,7 +15,7 @@
 > 
 > Simulation Zones are not covered here, as I rarely use them. Understanding Repeat and For Each Zones already provides a good foundation for working with iterative workflows.
 > 
-> **Disclaimer:** This is a personal curation. There are many other incredible channels with amazing tutorials, but I've kept this list to the essentials that I believe have made the biggest difference in my understanding of Geometry Nodes.
+> **Disclaimer:** This is a personal and ongoing curation, not a definitive list. There are many other incredible channels and tutorials out there. I’ve only included resources I’ve personally watched so far, and I’m always happy to hear new recommendations!
 
 ### Fundamentals
 
