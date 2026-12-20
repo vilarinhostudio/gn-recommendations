@@ -41,7 +41,6 @@
 	- Best starting point (because it's free)
 2. **Paid |** [Chhatrapati Shivaji Airport - Erindale](https://youtu.be/BCQ8_KoHL1g?is=R0QzQgc7kriDalrT)
 3. **Paid |** [Solar Trees - Erindale](https://youtu.be/UqN2Etyx9R4?is=eDVdm2PXA4fbkDmR)
-	- Great for understanding SDF and Volumes (not the newer SDF Grid nodes) and more.
 4. **Paid |** [Pancho Arena - Erindale](https://youtu.be/vV_0cwoud_w?is=8R2w8M4BTRC7PMWL)
 5. **Paid |** [Medina Airport - Erindale](https://youtu.be/qldfo9xBgow?is=9gDdgbAIB7sSaXMq)
 	- Incredible curve understanding, and the last 2 videos have an excellent workflow for Surface Tessellation
