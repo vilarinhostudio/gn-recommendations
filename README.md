@@ -52,7 +52,8 @@
 	2. *(Need More)*
 2. UVs
 	1. Erin's mesh wrapping (intermediate 1)
-	2. *(Need More)*
+	2. [Sample UV Surface - Bradley Animation](https://youtu.be/RXmS9R-DFTM?is=AWkOtU4jX-UOxQ-4)
+	3. [Procedural UV](https://youtu.be/hkxMfgwD40o?is=-ls4nqPQox_HB4Sa)
 3. For Each Zone
 	1. [Tesselation - CG Matter](https://youtu.be/Bsh7kGb5P1k?is=zYoDRKBLhZIOeVPo)
 4. Edge Paths:
