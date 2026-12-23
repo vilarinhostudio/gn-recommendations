@@ -34,6 +34,7 @@
 6. [Custom Bounding Boxes - Erindale](https://youtu.be/Ms6CX8Gsd5A?is=aAbBON_s1eCAPvtz)
 7. [Array Objects - Erindale](https://youtu.be/xhmxZCiFtLs?is=HrH7jDuMVCd4KFsO)
 8. [Instance on Edges - Erindale](https://youtu.be/i0hvnvMXJuI?is=9E4zvT2I8dEFrRJD)
+9. [Vertex Groups - Erindale](https://youtu.be/ezMKUwK7CEE?is=9YfU562hJiYwobVL)
 
 ### Intermediate 2 / Advanced
 
